@@ -75,7 +75,7 @@ journal:
   - no: 26
     year: 2026
     title: "Controlling Memristor Stochasticity for Synaptic Computing and Hardware Security"
-    authors: "Kyoung-Min Kim†, Ui Do Ji†, Jungyeop Oh*, Byung Chul Jang*"
+    authors: "Kyoung-Min Kim†, Ui Do Ji†, Byung Chul Jang*, Jungyeop Oh*"
     venue: "Materials Horizons"
     detail: "in press (2026)"
     note: "IF 11.4, JCR top 11.2%"   # JCR 2026 (2025 JIF): Chemistry, Multidisciplinary 28/250
