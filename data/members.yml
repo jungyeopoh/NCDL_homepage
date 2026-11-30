@@ -71,7 +71,7 @@ interns:
     name_ko: ""
   - name: "Kyoungmin Kim"
     name_ko: ""
-    aliases: ["Kyung-Min Kim"]   # 논문에 다른 영문 표기로 실린 경우
+    aliases: ["Kyoung-Min Kim", "Kyung-Min Kim"]   # 논문에 다른 영문 표기로 실린 경우
 
 # 졸업생 예시:
 #  - name: "Gildong Hong"

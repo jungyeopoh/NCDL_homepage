@@ -37,7 +37,7 @@ Reply to him in Korean.
 
 ## Open items (ask when relevant)
 - Korean names of the undergraduate interns (he says 윤성민; the English name is Seokmin Youn).
-- Spelling "Ui Do Ji" on journal #26 (Crossref lists "UI Do Ji").
+- Journal #26 (Materials Horizons) is online since 2026-11-25 without volume/pages: replace "in press (2026)" once the issue is assigned. Published page spells "Kyoung-Min Kim" and "Ui Do Ji"; co-first/corresponding marks not yet checked against the published page.
 - Bi2O2Se synthesis figure is cited as ACS Nano 19, 638 (from his slides); it may belong to ACS Nano 19, 5406.
 - Which papers were journal covers; ORCID iD; school domain (ncdl.cau.ac.kr, CNAME to jungyeopoh.github.io, then Settings → Pages → Custom domain, done by him).
 - IF values on papers #1–#25 are his own (mostly the values current when he listed them); ask before refreshing them.
