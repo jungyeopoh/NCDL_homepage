@@ -12,7 +12,7 @@
 
 "Advanced Materials": { if: 29.1, jcr: 2.0, rank: "Chemistry, Multidisciplinary 5/250" }
 "Advanced Functional Materials": { if: 19.9, jcr: 4.4, rank: "Chemistry, Multidisciplinary 11/250" }
-"ACS Nano": { if: 17.3, jcr: 6.4, rank: "Materials Science, Multidisciplinary 30/472" }
+"ACS Nano": { if: 17.3, jcr: 6.3, rank: "Materials Science, Multidisciplinary 30/473" }
 "Advanced Science": { if: 14.1, jcr: 9.6, rank: "Chemistry, Multidisciplinary 24/250" }
 "Science Advances": { if: 13.9, jcr: 8.6, rank: "Multidisciplinary Sciences 12/140" }
 "Small": { if: 11.8, jcr: 8.4, rank: "Physics, Applied 16/191" }

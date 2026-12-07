@@ -27,6 +27,12 @@
 in_progress:
   # role: 저자 목록을 다 적지 않을 때 교수 역할 표시용 (first / corresponding / first, corresponding)
   # 연구실 학생 이름은 members.yml 과 같으면 자동으로 밑줄 표시됩니다.
+  - status: "Accepted"
+    title: "Three-Terminal MoS2 Charge-Trap Synaptic Transistors for Hardware-Aware Lightweight Transformer Computing"
+    authors: "Hyeonji Lee, Seohak Park, Wonbae Ahn, Mingu Kang, Seungsun Yoo, Minseok Choi, Jungyeop Oh*, Sung-Yool Choi*"
+    venue: "ACS Nano"
+    note: "IF 17.3, JCR top 6.3%"   # JCR 2026 (2025 JIF): Materials Science, Multidisciplinary 30/473 (LetPub, 2026-12-08)
+
   - status: "Revision"
     title: "Transistor-based soma and dendrite devices for dendritic neural networks"
     authors: ""
@@ -38,12 +44,6 @@ in_progress:
     authors: ""
     role: "corresponding"
     venue: "Small"
-
-  - status: "Revision"
-    title: "Charge-trap memory for Transformer neural networks"
-    authors: ""
-    role: "corresponding"
-    venue: "ACS Nano"
 
   - status: "Under review"
     title: "Adaptive leaky integrate-and-fire neurons for neuromorphic computing"
