@@ -16,7 +16,7 @@
 "Advanced Science": { if: 14.1, jcr: 9.6, rank: "Chemistry, Multidisciplinary 24/250" }
 "Science Advances": { if: 13.9, jcr: 8.6, rank: "Multidisciplinary Sciences 12/140" }
 "Small": { if: 11.8, jcr: 8.4, rank: "Physics, Applied 16/191" }
-"Materials Horizons": { if: 11.4, jcr: 11.2, rank: "Chemistry, Multidisciplinary 28/250" }
+"Materials Horizons": { if: 11.4, jcr: 11.2, rank: "Chemistry, Multidisciplinary 28/251" }
 "Nano Letters": { if: 9.1, jcr: 14.1, rank: "Physics, Applied 27/191" }
 "Device": { if: 8.7, jcr: 19.5, rank: "Materials Science, Multidisciplinary 92/472" }
 "ACS Applied Materials & Interfaces": { if: 7.8, jcr: 22.5, rank: "Materials Science, Multidisciplinary 106/472" }
